@@ -1,0 +1,53 @@
+.card {
+    box-shadow: 0 9px 60px  rgb(107, 160, 229); opacity: 17; background-color: rgb(181, 241, 175);  border-radius: 0px 60px; animation: aparecer 1s forwards; transition: transform 0.4s;transition: transform 0.3s ease; width: 600px; padding: 30px; margin: auto;
+}
+.card:hover {
+    transform: scale(1.05); /* Aumenta ligeramente el tamaño */
+}
+@keyframes aparecer {
+    to {
+    opacity: 5;
+}
+}
+
+body {
+    padding: 80px; background-color: rgb(229, 236, 191); text-align: center; font-family: cursive; overflow: hidden;
+}
+@media screen and (min-width: 600px) { 
+    body {
+    display: flex;         /* Alinea las tarjetas horizontalmente */
+    gap: 50px;             /* Espacio entre las tarjetas */
+    flex-wrap: grow;       /* Permite que se ajusten y bajen si no caben */
+}
+}
+
+
+h1 {
+    font-size: 30px; font-weight: 5; 
+}
+p {
+    padding: 10px; text-align: justify;
+}
+
+img{
+    border-radius:20px; width: 350px; box-shadow: 0 9px 60px  rgb(107, 160, 229);  opacity: 30; animation: aparecer 1s forwards; transition: transform 0.4s;
+}
+
+.img{
+    padding: 10px;
+    transition: transform 0.3s ease;
+}
+
+.img:hover {
+  transform: scale(1.05); /* Aumenta ligeramente el tamaño */
+}
+@keyframes aparecer {
+    to {
+    opacity: 5;
+}
+}
+img:hover {
+    transform: translateY(-30px);
+}
+
+
